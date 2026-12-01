@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar Personagem</title>
+    <link rel="stylesheet" href="estilo2.css">
+</head>
+<body>
+
+    <div class="form-page-container">
+
+        <header class="header">
+            <h1 class="titulo">Cadastrar Personagem</h1>
+            <a href="index.html" class="btn-voltar">&larr; Voltar ao Catálogo</a>
+        </header>
+
+        <main class="content">
+            <form id="meuFormulario" class="formulario-cadastro">
+
+                <div class="input-grupo">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" placeholder="Nome do personagem" required>
+                </div>
+
+                <div class="input-grupo">
+                    <label for="codinome">Codinome</label>
+                    <input type="text" id="codinome" placeholder="Codinome" required>
+                </div>
+
+                <div class="input-grupo">
+                    <label for="tipo">Tipo</label>
+                    <input type="text" id="tipo" placeholder="Ex: Herói, Vilão..." required>
+                </div>
+
+                <div class="input-grupo">
+                    <label for="status">Status</label>
+                    <input type="text" id="status" placeholder="Ex: Ativo, Desaparecido..." required>
+                </div>
+
+                <div class="input-grupo">
+                    <label for="imagem">URL da Imagem</label>
+                    <input type="text" id="imagem" placeholder="https://..." required>
+                </div>
+
+                <button type="submit" class="btn-enviar">Cadastrar Personagem</button>
+            </form>
+        </main>
+
+    </div>
+
+    <script src="scriptForm.js"></script>
+</body>
+</html>
